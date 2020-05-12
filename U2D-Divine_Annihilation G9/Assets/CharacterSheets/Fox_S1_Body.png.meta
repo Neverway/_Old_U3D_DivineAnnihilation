@@ -1,0 +1,264 @@
+fileFormatVersion: 2
+guid: f65727b7ecedf4a4290d30d4d5791b12
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    physicsShape: []
+    bones:
+    - name: Waist
+      position: {x: 23.42212, y: 17.133936, z: 0}
+      rotation: {x: 0, y: 0, z: 0.70217437, w: 0.712005}
+      length: 5.073389
+      parentId: -1
+    - name: Stomach
+      position: {x: 5.0733886, y: -0.00000041709012, z: 0}
+      rotation: {x: 0, y: 0, z: 0.008647197, w: 0.9999626}
+      length: 5.0733094
+      parentId: 0
+    - name: Chest
+      position: {x: 5.07331, y: -0.000011349152, z: 0}
+      rotation: {x: 0, y: 0, z: -0.004527593, w: 0.9999898}
+      length: 4.6816587
+      parentId: 1
+    - name: Left_Leg
+      position: {x: 20.658354, y: 12.663438, z: 0}
+      rotation: {x: 0, y: 0, z: -0.71111155, w: 0.7030793}
+      length: 4.0890245
+      parentId: -1
+    - name: Left_Knee
+      position: {x: 4.0890245, y: 0.00000056091125, z: 0}
+      rotation: {x: 0, y: 0, z: -0.004325823, w: 0.9999907}
+      length: 6.5428944
+      parentId: 3
+    - name: Left_Foot
+      position: {x: 6.5428944, y: 0.0000120108825, z: 0}
+      rotation: {x: 0, y: 0, z: 0.0021392233, w: 0.99999774}
+      length: 1.8872206
+      parentId: 4
+    - name: Right_Leg
+      position: {x: 27.575745, y: 12.719053, z: 0}
+      rotation: {x: 0, y: 0, z: -0.71168596, w: 0.7024978}
+      length: 4.208616
+      parentId: -1
+    - name: Right_Knee
+      position: {x: 4.208616, y: 0.00000079660276, z: 0}
+      rotation: {x: 0, y: 0, z: 0.0064949975, w: 0.9999789}
+      length: 6.5057983
+      parentId: 6
+    - name: Right_Foot
+      position: {x: 6.505798, y: -0.0000043451378, z: 0}
+      rotation: {x: 0, y: 0, z: -0.012915246, w: 0.9999166}
+      length: 1.8291363
+      parentId: 7
+    - name: Right_Shoulder
+      position: {x: 37.149845, y: 30.36793, z: 0}
+      rotation: {x: 0, y: 0, z: -0.14727357, w: 0.9890958}
+      length: 2.9099886
+      parentId: -1
+    - name: Right_Arm
+      position: {x: 2.909988, y: 0.00000019524805, z: 0}
+      rotation: {x: 0, y: 0, z: -0.5839894, w: 0.8117613}
+      length: 4.784982
+      parentId: 9
+    - name: Right_Forearm
+      position: {x: 4.7849827, y: 0.0000008473546, z: 0}
+      rotation: {x: 0, y: 0, z: -0.016452797, w: 0.99986464}
+      length: 5.7590656
+      parentId: 10
+    - name: Right_Hand
+      position: {x: 5.759065, y: -0.000012771427, z: 0}
+      rotation: {x: 0, y: 0, z: 0.00066860666, w: 0.99999976}
+      length: 2.8790398
+      parentId: 11
+    - name: Left_Shoulder
+      position: {x: 10.797998, y: 30.523226, z: 0}
+      rotation: {x: 0, y: 0, z: -0.9756475, w: 0.21934432}
+      length: 3.125369
+      parentId: -1
+    - name: Left_Arm
+      position: {x: 3.125369, y: 0.00000016999272, z: 0}
+      rotation: {x: 0, y: 0, z: 0.525254, w: 0.8509455}
+      length: 4.604861
+      parentId: 13
+    - name: Left_Forearm
+      position: {x: 4.6048603, y: 0.00000042631873, z: 0}
+      rotation: {x: 0, y: 0, z: 0.018701078, w: 0.9998251}
+      length: 5.6232977
+      parentId: 14
+    - name: Left_Hand
+      position: {x: 5.623297, y: 0.0000076503375, z: 0}
+      rotation: {x: 0, y: 0, z: -0.011109991, w: 0.9999383}
+      length: 2.9061575
+      parentId: 15
+    - name: Tail
+      position: {x: 35.274677, y: 11.0391245, z: 0}
+      rotation: {x: 0, y: 0, z: -0.008084336, w: 0.99996734}
+      length: 4.5124574
+      parentId: -1
+    - name: Tail_1
+      position: {x: 4.5124545, y: 0.0000043287973, z: 0}
+      rotation: {x: 0, y: 0, z: -0.39562717, w: 0.91841125}
+      length: 3.4365199
+      parentId: 17
+    - name: Tail_2
+      position: {x: 3.4365213, y: 0.0000002920366, z: 0}
+      rotation: {x: 0, y: 0, z: -0.32556412, w: 0.94552}
+      length: 3.9734054
+      parentId: 18
+    - name: Tail_3
+      position: {x: 3.9734058, y: 0.00000322034, z: 0}
+      rotation: {x: 0, y: 0, z: -0.10442944, w: 0.9945323}
+      length: 2.8789046
+      parentId: 19
+    - name: Scarf
+      position: {x: 15.359129, y: 43.31753, z: 0}
+      rotation: {x: 0, y: 0, z: -0.0024717355, w: 0.99999696}
+      length: 7.602022
+      parentId: -1
+    - name: Scarf_1
+      position: {x: 7.6020217, y: 0.0000033041927, z: 0}
+      rotation: {x: 0, y: 0, z: 0.01691368, w: 0.99985695}
+      length: 6.513278
+      parentId: 21
+    - name: Scarf_2
+      position: {x: 6.5132785, y: 0.0000022240406, z: 0}
+      rotation: {x: 0, y: 0, z: -0.32530954, w: 0.9456076}
+      length: 3.876414
+      parentId: 22
+    - name: Scarf_3
+      position: {x: 3.876413, y: 0.0000033694307, z: 0}
+      rotation: {x: 0, y: 0, z: -0.38777268, w: 0.9217551}
+      length: 4.028875
+      parentId: 23
+    - name: Scarf_4
+      position: {x: 4.0288725, y: 0.0000032741486, z: 0}
+      rotation: {x: 0, y: 0, z: 0.08562778, w: 0.9963273}
+      length: 3.6774917
+      parentId: 24
+    - name: Left_Ear
+      position: {x: 14.490983, y: 65.71128, z: 0}
+      rotation: {x: 0, y: 0, z: 0.8418143, w: 0.53976727}
+      length: 3.5915346
+      parentId: -1
+    - name: Left_Ear_1
+      position: {x: 3.5915396, y: -0.0000012146764, z: 0}
+      rotation: {x: 0, y: 0, z: -0.114738986, w: 0.9933957}
+      length: 5.0675654
+      parentId: 26
+    - name: Right_Ear
+      position: {x: 33.601772, y: 65.621765, z: 0}
+      rotation: {x: 0, y: 0, z: 0.5492645, w: 0.8356486}
+      length: 3.5517857
+      parentId: -1
+    - name: Right_Ear_1
+      position: {x: 3.551791, y: -0.0000009243995, z: 0}
+      rotation: {x: 0, y: 0, z: 0.10298513, w: 0.9946829}
+      length: 5.182811
+      parentId: 28
+    - name: Head
+      position: {x: 23.473566, y: 48.16403, z: 0}
+      rotation: {x: 0, y: 0, z: 0.7042755, w: 0.7099268}
+      length: 6.3799453
+      parentId: -1
+    - name: Root
+      position: {x: 6.2657375, y: 2.8865783, z: 0}
+      rotation: {x: 0, y: 0, z: 0.70442337, w: 0.7097801}
+      length: 6.13489
+      parentId: -1
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
