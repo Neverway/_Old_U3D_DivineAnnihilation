@@ -90,160 +90,160 @@ TextureImporter:
     physicsShape: []
     bones:
     - name: Waist
-      position: {x: 23.42212, y: 17.133936, z: 0}
-      rotation: {x: 0, y: 0, z: 0.70217437, w: 0.712005}
+      position: {x: 14.376915, y: -17.047958, z: 2}
+      rotation: {x: 0, y: 0, z: -0.0031635843, w: 0.99999505}
       length: 5.073389
-      parentId: -1
+      parentId: 31
     - name: Stomach
-      position: {x: 5.0733886, y: -0.00000041709012, z: 0}
+      position: {x: 5.0733886, y: -0.00000041709012, z: 2}
       rotation: {x: 0, y: 0, z: 0.008647197, w: 0.9999626}
       length: 5.0733094
       parentId: 0
     - name: Chest
-      position: {x: 5.07331, y: -0.000011349152, z: 0}
-      rotation: {x: 0, y: 0, z: -0.004527593, w: 0.9999898}
+      position: {x: 5.07331, y: -0.000011349152, z: 2}
+      rotation: {x: 0, y: 0, z: -0.0045276354, w: 0.99998975}
       length: 4.6816587
       parentId: 1
-    - name: Left_Leg
-      position: {x: 20.658354, y: 12.663438, z: 0}
-      rotation: {x: 0, y: 0, z: -0.71111155, w: 0.7030793}
+    - name: Right_Leg
+      position: {x: -4.5084896, y: 2.7013478, z: 2}
+      rotation: {x: 0, y: 0, z: -0.9999992, w: 0.0012716802}
       length: 4.0890245
-      parentId: -1
-    - name: Left_Knee
-      position: {x: 4.0890245, y: 0.00000056091125, z: 0}
-      rotation: {x: 0, y: 0, z: -0.004325823, w: 0.9999907}
-      length: 6.5428944
+      parentId: 0
+    - name: Right_Knee
+      position: {x: 4.0890245, y: 0.00000056091125, z: 2}
+      rotation: {x: 0, y: 0, z: -0.0043227375, w: 0.99999064}
+      length: 6.542895
       parentId: 3
-    - name: Left_Foot
-      position: {x: 6.5428944, y: 0.0000120108825, z: 0}
-      rotation: {x: 0, y: 0, z: 0.0021392233, w: 0.99999774}
+    - name: Right_Foot
+      position: {x: 6.5428934, y: -0.000030444266, z: 2}
+      rotation: {x: 0, y: 0, z: 0.002136121, w: 0.9999978}
       length: 1.8872206
       parentId: 4
-    - name: Right_Leg
-      position: {x: 27.575745, y: 12.719053, z: 0}
-      rotation: {x: 0, y: 0, z: -0.71168596, w: 0.7024978}
+    - name: Left_Leg
+      position: {x: -4.356712, y: -4.214602, z: 2}
+      rotation: {x: 0, y: 0, z: -0.99999994, w: 0.00045431132}
       length: 4.208616
-      parentId: -1
-    - name: Right_Knee
-      position: {x: 4.208616, y: 0.00000079660276, z: 0}
-      rotation: {x: 0, y: 0, z: 0.0064949975, w: 0.9999789}
-      length: 6.5057983
+      parentId: 0
+    - name: Left_Knee
+      position: {x: 4.208616, y: 0.00000079660276, z: 2}
+      rotation: {x: 0, y: 0, z: 0.0064938655, w: 0.9999789}
+      length: 6.505798
       parentId: 6
-    - name: Right_Foot
-      position: {x: 6.505798, y: -0.0000043451378, z: 0}
-      rotation: {x: 0, y: 0, z: -0.012915246, w: 0.9999166}
+    - name: Left_Foot
+      position: {x: 6.5057974, y: 0.0000101452715, z: 2}
+      rotation: {x: 0, y: 0, z: -0.012914138, w: 0.9999166}
       length: 1.8291363
       parentId: 7
-    - name: Right_Shoulder
-      position: {x: 37.149845, y: 30.36793, z: 0}
-      rotation: {x: 0, y: 0, z: -0.14727357, w: 0.9890958}
+    - name: Left_Shoulder
+      position: {x: 3.1652093, y: -13.656684, z: 1}
+      rotation: {x: 0, y: 0, z: -0.80184567, w: 0.59753126}
       length: 2.9099886
-      parentId: -1
-    - name: Right_Arm
-      position: {x: 2.909988, y: 0.00000019524805, z: 0}
+      parentId: 2
+    - name: Left_Arm
+      position: {x: 2.909988, y: 0.00000019524805, z: 3}
       rotation: {x: 0, y: 0, z: -0.5839894, w: 0.8117613}
       length: 4.784982
       parentId: 9
-    - name: Right_Forearm
-      position: {x: 4.7849827, y: 0.0000008473546, z: 0}
-      rotation: {x: 0, y: 0, z: -0.016452797, w: 0.99986464}
-      length: 5.7590656
+    - name: Left_Forearm
+      position: {x: 4.7849827, y: 0.0000008473546, z: 3}
+      rotation: {x: 0, y: 0, z: -0.016454607, w: 0.99986464}
+      length: 5.759065
       parentId: 10
-    - name: Right_Hand
-      position: {x: 5.759065, y: -0.000012771427, z: 0}
-      rotation: {x: 0, y: 0, z: 0.00066860666, w: 0.99999976}
+    - name: Left_Hand
+      position: {x: 5.759065, y: 0.000010026833, z: 3}
+      rotation: {x: 0, y: 0, z: 0.00067038764, w: 0.9999998}
       length: 2.8790398
       parentId: 11
-    - name: Left_Shoulder
-      position: {x: 10.797998, y: 30.523226, z: 0}
-      rotation: {x: 0, y: 0, z: -0.9756475, w: 0.21934432}
-      length: 3.125369
-      parentId: -1
-    - name: Left_Arm
-      position: {x: 3.125369, y: 0.00000016999272, z: 0}
+    - name: Right_Shoulder
+      position: {x: 3.1712618, y: 12.6956215, z: 1}
+      rotation: {x: 0, y: 0, z: -0.84649783, w: -0.53239226}
+      length: 3.1253693
+      parentId: 2
+    - name: Right_Arm
+      position: {x: 3.1253695, y: -0.000000034096203, z: 3}
       rotation: {x: 0, y: 0, z: 0.525254, w: 0.8509455}
       length: 4.604861
       parentId: 13
-    - name: Left_Forearm
-      position: {x: 4.6048603, y: 0.00000042631873, z: 0}
+    - name: Right_Forearm
+      position: {x: 4.6048603, y: 0.00000042643927, z: 3}
       rotation: {x: 0, y: 0, z: 0.018701078, w: 0.9998251}
       length: 5.6232977
       parentId: 14
-    - name: Left_Hand
-      position: {x: 5.623297, y: 0.0000076503375, z: 0}
-      rotation: {x: 0, y: 0, z: -0.011109991, w: 0.9999383}
+    - name: Right_Hand
+      position: {x: 5.623297, y: 0.0000076503375, z: 3}
+      rotation: {x: 0, y: 0, z: -0.011109972, w: 0.9999383}
       length: 2.9061575
       parentId: 15
     - name: Tail
-      position: {x: 35.274677, y: 11.0391245, z: 0}
-      rotation: {x: 0, y: 0, z: -0.008084336, w: 0.99996734}
-      length: 4.5124574
-      parentId: -1
+      position: {x: -5.9294457, y: -11.936146, z: 0}
+      rotation: {x: 0, y: 0, z: -0.7079075, w: 0.70630515}
+      length: 4.5124536
+      parentId: 0
     - name: Tail_1
-      position: {x: 4.5124545, y: 0.0000043287973, z: 0}
-      rotation: {x: 0, y: 0, z: -0.39562717, w: 0.91841125}
-      length: 3.4365199
+      position: {x: 4.5124507, y: 0.00000522067, z: 0}
+      rotation: {x: 0, y: 0, z: -0.39562717, w: 0.9184112}
+      length: 3.4365208
       parentId: 17
     - name: Tail_2
-      position: {x: 3.4365213, y: 0.0000002920366, z: 0}
-      rotation: {x: 0, y: 0, z: -0.32556412, w: 0.94552}
-      length: 3.9734054
+      position: {x: 3.4365227, y: 0.0000017951265, z: 0}
+      rotation: {x: 0, y: 0, z: -0.32556367, w: 0.94552016}
+      length: 3.9734058
       parentId: 18
     - name: Tail_3
-      position: {x: 3.9734058, y: 0.00000322034, z: 0}
-      rotation: {x: 0, y: 0, z: -0.10442944, w: 0.9945323}
+      position: {x: 3.9734058, y: -0.00000011709517, z: 0}
+      rotation: {x: 0, y: 0, z: -0.10442992, w: 0.9945323}
       length: 2.8789046
       parentId: 19
     - name: Scarf
-      position: {x: 15.359129, y: 43.31753, z: 0}
-      rotation: {x: 0, y: 0, z: -0.0024717355, w: 0.99999696}
+      position: {x: 15.991195, y: 8.207023, z: 4}
+      rotation: {x: 0, y: 0, z: -0.7068522, w: 0.7073613}
       length: 7.602022
-      parentId: -1
+      parentId: 2
     - name: Scarf_1
-      position: {x: 7.6020217, y: 0.0000033041927, z: 0}
+      position: {x: 7.6020217, y: 0.0000033041927, z: 4}
       rotation: {x: 0, y: 0, z: 0.01691368, w: 0.99985695}
       length: 6.513278
       parentId: 21
     - name: Scarf_2
-      position: {x: 6.5132785, y: 0.0000022240406, z: 0}
-      rotation: {x: 0, y: 0, z: -0.32530954, w: 0.9456076}
-      length: 3.876414
+      position: {x: 6.5132785, y: 0.0000022240406, z: 4}
+      rotation: {x: 0, y: 0, z: -0.32530913, w: 0.9456077}
+      length: 3.876412
       parentId: 22
     - name: Scarf_3
-      position: {x: 3.876413, y: 0.0000033694307, z: 0}
-      rotation: {x: 0, y: 0, z: -0.38777268, w: 0.9217551}
-      length: 4.028875
+      position: {x: 3.8764133, y: 0.000000040664418, z: 4}
+      rotation: {x: 0, y: 0, z: -0.38777262, w: 0.9217551}
+      length: 4.0288715
       parentId: 23
     - name: Scarf_4
-      position: {x: 4.0288725, y: 0.0000032741486, z: 0}
-      rotation: {x: 0, y: 0, z: 0.08562778, w: 0.9963273}
+      position: {x: 4.0288725, y: 0.0000010103832, z: 4}
+      rotation: {x: 0, y: 0, z: 0.08562727, w: 0.9963273}
       length: 3.6774917
       parentId: 24
-    - name: Left_Ear
-      position: {x: 14.490983, y: 65.71128, z: 0}
-      rotation: {x: 0, y: 0, z: 0.8418143, w: 0.53976727}
-      length: 3.5915346
-      parentId: -1
-    - name: Left_Ear_1
-      position: {x: 3.5915396, y: -0.0000012146764, z: 0}
-      rotation: {x: 0, y: 0, z: -0.114738986, w: 0.9933957}
+    - name: Right_Ear
+      position: {x: 17.474901, y: 9.122536, z: 0}
+      rotation: {x: 0, y: 0, z: 0.21748132, w: 0.9760645}
+      length: 3.5915418
+      parentId: 30
+    - name: Right_Ear_1
+      position: {x: 3.5915403, y: -0.0000006236364, z: 0}
+      rotation: {x: 0, y: 0, z: -0.11473864, w: 0.99339575}
       length: 5.0675654
       parentId: 26
-    - name: Right_Ear
-      position: {x: 33.601772, y: 65.621765, z: 0}
-      rotation: {x: 0, y: 0, z: 0.5492645, w: 0.8356486}
-      length: 3.5517857
-      parentId: -1
-    - name: Right_Ear_1
-      position: {x: 3.551791, y: -0.0000009243995, z: 0}
-      rotation: {x: 0, y: 0, z: 0.10298513, w: 0.9946829}
+    - name: Left_Ear
+      position: {x: 17.538124, y: -9.9883585, z: 0}
+      rotation: {x: 0, y: 0, z: -0.1985893, w: 0.9800828}
+      length: 3.551794
+      parentId: 30
+    - name: Left_Ear_1
+      position: {x: 3.5517943, y: -0.0000001619976, z: 0}
+      rotation: {x: 0, y: 0, z: 0.10298517, w: 0.9946829}
       length: 5.182811
       parentId: 28
     - name: Head
-      position: {x: 23.473566, y: 48.16403, z: 0}
-      rotation: {x: 0, y: 0, z: 0.7042755, w: 0.7099268}
+      position: {x: 20.88357, y: 0.12016334, z: 2}
+      rotation: {x: 0, y: 0, z: -0.0011643552, w: 0.99999934}
       length: 6.3799453
-      parentId: -1
+      parentId: 2
     - name: Root
       position: {x: 6.2657375, y: 2.8865783, z: 0}
       rotation: {x: 0, y: 0, z: 0.70442337, w: 0.7097801}
